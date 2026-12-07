@@ -5,11 +5,12 @@
 | Rubrique | Contenu |
 |---|---|
 | Intitulé | Active Directory, DNS et DHCP |
-| Titres visés | TSSR (RNCP42463) et AIS (RNCP37680) |
-| Blocs visés | BC02 "Exploiter les éléments de l'infrastructure" (TSSR) ; BC01 "Administrer et sécuriser les infrastructures" (AIS) |
+| Titres visés | Technicien supérieur systèmes et réseaux (TSSR, RNCP42463), niveau 5, délivré par le ministère du Travail et des Solidarités ; Administrateur d'infrastructures sécurisées (AIS, RNCP37680), niveau 6, délivré par le ministère du Travail et des Solidarités |
+| Blocs visés | RNCP42463BC02 "Exploiter les éléments de l'infrastructure" ; RNCP37680BC01 "Administrer et sécuriser les infrastructures" |
 | Durée | 0,5 jour, soit 3 h 30 |
-| Version du cours | v1.0.2 |
-| Dépôt du cours | https://github.com/DiginamicAcademy/AD-DNS-DHCP |
+| Mode de déroulement | mixte : présentiel, distanciel ou mode mixte |
+| Encadrement | formateur ou formatrice |
+| Version du cours | v1.0.4 |
 
 ## 2. Public visé
 
@@ -22,12 +23,10 @@ Le module s'adresse aux apprenants qui préparent :
 
 ## 3. Prérequis
 
-- Utiliser un poste de travail Windows au quotidien.
-- Connaître les notions de base d'un réseau IP : adresse, masque de
-  sous-réseau et passerelle.
-
-Aucune connaissance préalable d'Active Directory, de DNS ou de DHCP n'est
-requise : le cours part des définitions.
+Le cours ne pose aucun prérequis formel : il part des définitions d'Active
+Directory, de DNS et de DHCP. Une familiarité avec un poste de travail Windows
+et avec les notions de base d'un réseau IP (adresse, masque de sous-réseau,
+passerelle) facilite la lecture des commandes et des exemples.
 
 ## 4. Objectifs pédagogiques et contribution au bloc
 
@@ -56,15 +55,16 @@ Le cours travaille les compétences suivantes :
 - Administrer et sécuriser les infrastructures réseaux ;
 - Administrer et sécuriser les infrastructures systèmes.
 
-## 5. Programme
+## 5. Programme minuté
 
-Durée totale : 3 h 30.
+La demi-journée se déroule de 9h00 à 12h30. Elle s'achève avant la pause
+déjeuner de 12h30 à 13h30 ; aucune séquence n'est programmée l'après-midi.
 
-| Séquence | Contenu | Durée |
+| Horaire | Séquence | Contenu |
 |---|---|---|
-| 1. Active Directory | Annuaire et centralisation ; contrôleur de domaine, fonctions, avantages et vulnérabilités ; LDAP, ports, unités d'organisation, objets et attributs ; questions "Vérifier ses acquis" | 1 h 30 |
-| 2. DNS | Besoin de résolution de noms ; NetBIOS et ses limites ; hiérarchie et composants DNS ; déroulement d'une requête ; `nslookup` ; questions "Vérifier ses acquis" | 1 h |
-| 3. DHCP | Composants ; échange DORA ; bail et renouvellement ; `ipconfig /release` et `ipconfig /renew` ; questions "Vérifier ses acquis" | 1 h |
+| 9h00 - 10h30 | Active Directory | Annuaire et centralisation ; contrôleur de domaine, fonctions, avantages et vulnérabilités ; LDAP, ports, unités d'organisation, objets et attributs ; questions "Vérifier ses acquis" |
+| 10h30 - 11h30 | La résolution de noms : DNS | Besoin de résolution de noms ; NetBIOS et ses limites ; hiérarchie et composants DNS ; déroulement d'une requête ; `nslookup` ; questions "Vérifier ses acquis" |
+| 11h30 - 12h30 | DHCP | Composants ; échange DORA ; bail et renouvellement ; `ipconfig /release` et `ipconfig /renew` ; questions "Vérifier ses acquis" |
 | **Total** | | **3 h 30** |
 
 ## 6. Méthodes pédagogiques
@@ -74,12 +74,17 @@ objectifs, expose les notions avec des tableaux comparatifs et des schémas,
 puis propose des questions de vérification des acquis avec leur correction.
 Les commandes de diagnostic sont présentées dans leur contexte d'utilisation.
 
+Un formateur ou une formatrice anime le module. Selon le mode retenu, il ou
+elle intervient en présentiel, à distance, ou selon une combinaison des deux.
+
 ## 7. Moyens
 
-Support de cours en Markdown, composé du sommaire [Readme.md](Readme.md) et de
-trois chapitres : [01-Active-Directory.md](01-Active-Directory.md),
-[02-DNS.md](02-DNS.md) et [03-DHCP.md](03-DHCP.md). Il comprend des schémas
+Le support de cours est rédigé en Markdown. Il comprend un sommaire, trois
+chapitres (Active Directory, La résolution de noms : DNS, DHCP), des schémas
 Mermaid et des exemples de commandes Windows.
+
+La formation peut se dérouler en présentiel, à distance ou en mode mixte. Un
+formateur ou une formatrice accompagne les apprenants pendant le déroulé.
 
 ## 8. Modalités d'évaluation
 
@@ -93,24 +98,42 @@ officielles des titres, définies par France Compétences.
 Le support est rédigé en Markdown : texte sélectionnable, structuré en titres,
 listes et tableaux, compatible avec les lecteurs d'écran. Les schémas Mermaid
 sont accompagnés, dans le texte, des étapes ou des listes qui en portent
-l'information. Les aménagements individuels sont examinés avec l'organisme de
-formation.
+l'information.
+
+La formation peut se dérouler en présentiel, à distance ou en mode mixte, ce
+qui permet d'adapter les conditions de suivi. Les aménagements individuels
+sont examinés avec l'organisme de formation.
 
 ## 10. Ressources
 
-- Dépôt du cours public : https://github.com/DiginamicAcademy/AD-DNS-DHCP,
-  version v1.0.2.
-- Sommaire et chapitres : [Readme.md](Readme.md),
-  [01-Active-Directory.md](01-Active-Directory.md),
-  [02-DNS.md](02-DNS.md), [03-DHCP.md](03-DHCP.md).
-- Fiches France Compétences :
-  [RNCP42463](https://www.francecompetences.fr/recherche/rncp/42463/) et
-  [RNCP37680](https://www.francecompetences.fr/recherche/rncp/37680/).
+Le sommaire du cours présente le parcours en trois étapes et les objectifs
+généraux du module.
+
+- **Active Directory.** Le chapitre explique ce que centralise Active
+  Directory, l'intérêt d'un annuaire, le rôle et les vulnérabilités du
+  contrôleur de domaine, puis le protocole LDAP, ses ports et le contenu de
+  l'annuaire (unités d'organisation, objets, attributs).
+  Portée pédagogique : il porte les objectifs 1 "Expliquer le rôle d'Active
+  Directory et l'intérêt d'un annuaire centralisé", 2 "Décrire les fonctions,
+  les avantages et les vulnérabilités d'un contrôleur de domaine" et 3
+  "Présenter le protocole LDAP et le contenu de l'annuaire".
+
+- **La résolution de noms : DNS.** Le chapitre part du besoin de résolution de
+  noms, montre les limites de NetBIOS, puis décrit la hiérarchie DNS, ses
+  composants, le déroulement d'une requête et l'usage de `nslookup`.
+  Portée pédagogique : il porte l'objectif 4 "Expliquer la résolution de noms,
+  de NetBIOS à DNS, et le fonctionnement d'une requête DNS".
+
+- **DHCP.** Le chapitre présente les composants d'un système DHCP, l'échange
+  DORA, la notion de bail et son renouvellement, avec `ipconfig /release` et
+  `ipconfig /renew`.
+  Portée pédagogique : il porte l'objectif 5 "Décrire l'échange DHCP (DORA) et
+  la notion de bail".
 
 ## 11. Mise à jour
 
-Ce syllabus a été mis à jour le 2026-12-04. Il correspond à la version v1.0.2
-du cours Active Directory, DNS et DHCP. Le référentiel RNCP a été consulté le
-2026-12-04 : fiches
-[RNCP42463](https://www.francecompetences.fr/recherche/rncp/42463/) et
-[RNCP37680](https://www.francecompetences.fr/recherche/rncp/37680/).
+Ce syllabus a été mis à jour le 7 décembre 2026. Il correspond à la version
+v1.0.4 du cours Active Directory, DNS et DHCP. Le référentiel RNCP a été
+consulté le 7 décembre 2026 : fiches
+https://www.francecompetences.fr/recherche/rncp/42463/ et
+https://www.francecompetences.fr/recherche/rncp/37680/.
